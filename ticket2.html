@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Booking Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .booking-container {
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 450px;
+        }
+
+        .booking-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        label {
+            font-size: 14px;
+            margin-top: 10px;
+            display: block;
+            color: #555;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 18px;
+            background: #007bff;
+            border: none;
+            color: #fff;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        .btn-reset {
+            background: #dc3545;
+        }
+    </style>
+</head>
+<body>
+
+<div class="booking-container">
+    <h2>Bus Ticket Booking</h2>
+    <form action="#" method="POST">
+
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Contact Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="source">Source City:</label>
+        <select id="source" name="source" required>
+            <option value="">Select Source City</option>
+            <option value="CityA">City A</option>
+            <option value="CityB">City B</option>
+        </select>
+
+        <label for="destination">Destination City:</label>
+        <select id="destination" name="destination" required>
+            <option value="">Select Destination City</option>
+            <option value="CityX">City X</option>
+            <option value="CityY">City Y</option>
+        </select>
+
+        <label for="journeyDate">Journey Date:</label>
+        <input type="date" id="journeyDate" name="journeyDate" required>
+
+        <label for="passengers">No. of Passengers:</label>
+        <input type="number" id="passengers" name="passengers" min="1" required>
+
+        <button type="submit">Book Ticket</button>
+        <button type="reset" class="btn-reset">Reset</button>
+    </form>
+</div>
+
+</body>
+</html>

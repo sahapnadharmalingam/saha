@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Bus Ticket Booking Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        form {
+            width: 500px;
+            padding: 20px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 15px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Bus Ticket Booking Form</h2>
+
+<form action="submit_booking.php" method="POST">
+
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email">
+
+    <label for="phone">Contact Number:</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="source">Source Station:</label>
+    <select id="source" name="source" required>
+        <option value="">-- Select Source --</option>
+        <option value="CityA">City A</option>
+        <option value="CityB">City B</option>
+        <option value="CityC">City C</option>
+    </select>
+
+    <label for="destination">Destination Station:</label>
+    <select id="destination" name="destination" required>
+        <option value="">-- Select Destination --</option>
+        <option value="CityX">City X</option>
+        <option value="CityY">City Y</option>
+        <option value="CityZ">City Z</option>
+    </select>
+
+    <label for="journeyDate">Date of Journey:</label>
+    <input type="date" id="journeyDate" name="journeyDate" required>
+
+    <label for="passengers">Number of Passengers:</label>
+    <input type="number" id="passengers" name="passengers" min="1" required>
+
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender">
+        <option value="">-- Select Gender --</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <button type="submit">Book Ticket</button>
+    <button type="reset">Reset</button>
+
+</form>
+
+</body>
+</html>
